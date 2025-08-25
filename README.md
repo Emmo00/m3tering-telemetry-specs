@@ -39,7 +39,7 @@ Array of objects with the following schema:
 [
   {
     "m3ter_id": "number",
-    "message": "string" // transaction payload in hex or specified format
+    "message": "string" // transaction payload in specification format
   }
 ]
 ```
@@ -71,5 +71,3 @@ Array of objects with the following schema:
 ```
 
 ---
-
-Do you want me to extend this spec in **OpenAPI (Swagger) format** so you can plug it directly into tools like Postman or code generators?
